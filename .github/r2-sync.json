@@ -1,0 +1,10 @@
+{
+  "defaults": {
+    "cacheControl": "public, max-age=300"
+  },
+  "files": [
+    {
+      "source": "XRCC/AI/4.0.0/ProviderCatalog.json"
+    }
+  ]
+}
