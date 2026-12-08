@@ -897,6 +897,36 @@
       "url": "https://api.minimax.io",
       "models": [
         {
+          "id": "MiniMax-M4",
+          "features": [ "ToolCalling" ],
+          "name": "MiniMax M4",
+          "parameters": {
+            "extraParams": {},
+            "fields": []
+          },
+          "taskCapabilities": [
+            {
+              "task": "TextChat",
+              "inputs": [
+                "Text"
+              ],
+              "outputs": [
+                "Text"
+              ]
+            },
+            {
+              "task": "AIQuiz",
+              "inputs": [
+                "Text"
+              ],
+              "outputs": [
+                "Text"
+              ]
+            }
+          ],
+          "generationTasks": []
+        },
+        {
           "id": "MiniMax-M3",
           "features": [ "ToolCalling" ],
           "name": "MiniMax M3",
