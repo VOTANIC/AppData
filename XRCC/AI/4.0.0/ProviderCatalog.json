@@ -33,7 +33,9 @@
             }
           ],
           "generationTasks": [],
-          "features": [ "ToolCalling" ]
+          "features": [
+            "ToolCalling"
+          ]
         },
         {
           "id": "gemini-3.5-flash-lite",
@@ -63,7 +65,9 @@
             }
           ],
           "generationTasks": [],
-          "features": [ "ToolCalling" ]
+          "features": [
+            "ToolCalling"
+          ]
         },
         {
           "id": "gemini-3.5-transcribe",
@@ -278,7 +282,6 @@
       "models": [
         {
           "id": "gemini-3.1-flash-lite",
-          "features": [ "ToolCalling" ],
           "name": "Gemini-3.1-Flash-Lite",
           "parameters": {
             "extraParams": {},
@@ -316,11 +319,13 @@
           ],
           "generationTasks": [
             "Quiz"
+          ],
+          "features": [
+            "ToolCalling"
           ]
         },
         {
           "id": "gemini-3.5-flash",
-          "features": [ "ToolCalling" ],
           "name": "Gemini-3.5-Flash",
           "parameters": {
             "extraParams": {},
@@ -348,11 +353,13 @@
               ]
             }
           ],
-          "generationTasks": []
+          "generationTasks": [],
+          "features": [
+            "ToolCalling"
+          ]
         },
         {
           "id": "gpt-5.4",
-          "features": [ "ToolCalling" ],
           "name": "GPT-5.4",
           "parameters": {
             "extraParams": {},
@@ -378,11 +385,13 @@
               ]
             }
           ],
-          "generationTasks": []
+          "generationTasks": [],
+          "features": [
+            "ToolCalling"
+          ]
         },
         {
           "id": "gpt-5.4-nano",
-          "features": [ "ToolCalling" ],
           "name": "GPT-5.4-Nano",
           "parameters": {
             "extraParams": {},
@@ -410,11 +419,13 @@
           ],
           "generationTasks": [
             "GenerateAICharacterData"
+          ],
+          "features": [
+            "ToolCalling"
           ]
         },
         {
           "id": "grok-4.6",
-          "features": [ "ToolCalling" ],
           "name": "Grok-4.6",
           "parameters": {
             "extraParams": {},
@@ -440,7 +451,10 @@
               ]
             }
           ],
-          "generationTasks": []
+          "generationTasks": [],
+          "features": [
+            "ToolCalling"
+          ]
         },
         {
           "id": "gpt-image-1.5",
@@ -898,7 +912,6 @@
       "models": [
         {
           "id": "MiniMax-M4",
-          "features": [ "ToolCalling" ],
           "name": "MiniMax M4",
           "parameters": {
             "extraParams": {},
@@ -924,11 +937,13 @@
               ]
             }
           ],
-          "generationTasks": []
+          "generationTasks": [],
+          "features": [
+            "ToolCalling"
+          ]
         },
         {
           "id": "MiniMax-M3",
-          "features": [ "ToolCalling" ],
           "name": "MiniMax M3",
           "parameters": {
             "extraParams": {},
@@ -954,11 +969,13 @@
               ]
             }
           ],
-          "generationTasks": []
+          "generationTasks": [],
+          "features": [
+            "ToolCalling"
+          ]
         },
         {
           "id": "MiniMax-M3.1-Flash",
-          "features": [ "ToolCalling" ],
           "name": "MiniMax M3.1 Flash",
           "parameters": {
             "extraParams": {},
@@ -984,7 +1001,10 @@
               ]
             }
           ],
-          "generationTasks": []
+          "generationTasks": [],
+          "features": [
+            "ToolCalling"
+          ]
         },
         {
           "id": "speech-2.8-hd",
@@ -1215,6 +1235,132 @@
             }
           ],
           "generationTasks": []
+        },
+        {
+          "id": "MiniMax-H3-Image",
+          "name": "MiniMax H3 Image",
+          "parameters": {
+            "extraParams": {
+              "output_format": "jpeg"
+            },
+            "fields": [
+              {
+                "key": "aspect_ratio",
+                "type": "select",
+                "label": "Aspect Ratio",
+                "defaultValue": "1:1",
+                "apiKey": "aspect_ratio",
+                "required": false,
+                "lowercase": false,
+                "min": "",
+                "max": "",
+                "options": [
+                  "auto",
+                  "1:1",
+                  "16:9",
+                  "9:16",
+                  "4:3",
+                  "3:4",
+                  "3:2",
+                  "2:3",
+                  "21:9"
+                ]
+              },
+              {
+                "key": "area",
+                "type": "select",
+                "label": "Resolution",
+                "defaultValue": "2K",
+                "apiKey": "area",
+                "required": false,
+                "lowercase": false,
+                "min": "",
+                "max": "",
+                "options": [
+                  "1K",
+                  "2K",
+                  "4K"
+                ]
+              }
+            ]
+          },
+          "taskCapabilities": [
+            {
+              "task": "TextToImage",
+              "inputs": [
+                "Text"
+              ],
+              "outputs": [
+                "Image"
+              ]
+            }
+          ],
+          "generationTasks": [
+            "Generate2DImage"
+          ]
+        },
+        {
+          "id": "MiniMax-H3-Image-Highspeed",
+          "name": "MiniMax H3 Image Highspeed",
+          "parameters": {
+            "extraParams": {
+              "output_format": "jpeg"
+            },
+            "fields": [
+              {
+                "key": "aspect_ratio",
+                "type": "select",
+                "label": "Aspect Ratio",
+                "defaultValue": "1:1",
+                "apiKey": "aspect_ratio",
+                "required": false,
+                "lowercase": false,
+                "min": "",
+                "max": "",
+                "options": [
+                  "auto",
+                  "1:1",
+                  "16:9",
+                  "9:16",
+                  "4:3",
+                  "3:4",
+                  "3:2",
+                  "2:3",
+                  "21:9"
+                ]
+              },
+              {
+                "key": "area",
+                "type": "select",
+                "label": "Resolution",
+                "defaultValue": "2K",
+                "apiKey": "area",
+                "required": false,
+                "lowercase": false,
+                "min": "",
+                "max": "",
+                "options": [
+                  "1K",
+                  "2K",
+                  "4K"
+                ]
+              }
+            ]
+          },
+          "taskCapabilities": [
+            {
+              "task": "TextToImage",
+              "inputs": [
+                "Text"
+              ],
+              "outputs": [
+                "Image"
+              ]
+            }
+          ],
+          "generationTasks": [
+            "Generate2DImage"
+          ]
         }
       ]
     },
@@ -1225,7 +1371,6 @@
       "models": [
         {
           "id": "deepseek/deepseek-v4.1-flash",
-          "features": [ "ToolCalling" ],
           "name": "DeepSeek V4.1 Flash",
           "parameters": {
             "extraParams": {},
@@ -1252,11 +1397,13 @@
               ]
             }
           ],
-          "generationTasks": []
+          "generationTasks": [],
+          "features": [
+            "ToolCalling"
+          ]
         },
         {
           "id": "z-ai/glm-5.3-flash",
-          "features": [ "ToolCalling" ],
           "name": "GLM 5.3 Flash",
           "parameters": {
             "extraParams": {},
@@ -1283,11 +1430,13 @@
               ]
             }
           ],
-          "generationTasks": []
+          "generationTasks": [],
+          "features": [
+            "ToolCalling"
+          ]
         },
         {
           "id": "minimax/minimax-m3.1-flash",
-          "features": [ "ToolCalling" ],
           "name": "MiniMax M3.1 Flash",
           "parameters": {
             "extraParams": {},
@@ -1314,7 +1463,10 @@
               ]
             }
           ],
-          "generationTasks": []
+          "generationTasks": [],
+          "features": [
+            "ToolCalling"
+          ]
         },
         {
           "id": "elevenlabs/eleven-v4-turbo",
